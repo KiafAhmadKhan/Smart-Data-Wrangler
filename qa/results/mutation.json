@@ -1,0 +1,98 @@
+[
+ {
+  "mutant": "IF labels inverted",
+  "file": "wrangler/transforms.py",
+  "status": "killed",
+  "killed_by": "test_contamination_slider_drives_outlier_lab_and_cleaning"
+ },
+ {
+  "mutant": "'N/A' no longer a null token",
+  "file": "wrangler/transforms.py",
+  "status": "killed",
+  "killed_by": "test_impute_converts_null_tokens"
+ },
+ {
+  "mutant": "date parsing: day-first flag flipped",
+  "file": "wrangler/transforms.py",
+  "status": "killed",
+  "killed_by": "test_remove_exact_and_near_duplicates"
+ },
+ {
+  "mutant": "health weights no longer sum to 1",
+  "file": "config.py",
+  "status": "killed",
+  "killed_by": "test_health_weights_sum_to_one"
+ },
+ {
+  "mutant": "near-duplicate detection disabled",
+  "file": "wrangler/transforms.py",
+  "status": "killed",
+  "killed_by": "test_offline_chat_answers"
+ },
+ {
+  "mutant": "PII column redaction disabled in AI prompt",
+  "file": "ai_copilot/gemini_advisor.py",
+  "status": "killed",
+  "killed_by": "test_offline_chat_answers"
+ },
+ {
+  "mutant": "wrong Gemini model",
+  "file": "config.py",
+  "status": "killed",
+  "killed_by": "test_gemini_path_uses_model_and_grounded_prompt"
+ },
+ {
+  "mutant": "contamination bounds not enforced",
+  "file": "ml_engine/outlier_detector.py",
+  "status": "killed",
+  "killed_by": "test_contamination_bounds"
+ },
+ {
+  "mutant": "median imputation uses mean",
+  "file": "wrangler/transforms.py",
+  "status": "killed",
+  "killed_by": "test_impute_strategies"
+ },
+ {
+  "mutant": "text columns reach the Isolation Forest",
+  "file": "wrangler/transforms.py",
+  "status": "killed",
+  "killed_by": "test_partly_numeric_text_column_is_not_used_as_a_feature"
+ },
+ {
+  "mutant": "undo no longer restores data",
+  "file": "wrangler/cleaner.py",
+  "status": "killed",
+  "killed_by": "test_history_undo_reset_and_original_untouched"
+ },
+ {
+  "mutant": "latin-1 fallback removed from CSV loader",
+  "file": "wrangler/loader.py",
+  "status": "killed",
+  "killed_by": "test_csv_bytes_bom_latin1_and_raw_tokens_preserved"
+ },
+ {
+  "mutant": "custom CSS hiding deploy button removed",
+  "file": "app.py",
+  "status": "killed",
+  "killed_by": "test_css_injected_right_after_page_config"
+ },
+ {
+  "mutant": "script generator drops the step arguments",
+  "file": "wrangler/cleaner.py",
+  "status": "killed",
+  "killed_by": "test_script_output_equals_app_output"
+ },
+ {
+  "mutant": "app recomputes on every rerun (memo disabled)",
+  "file": "app.py",
+  "status": "killed",
+  "killed_by": "test_expensive_results_are_memoised_across_streamlit_reruns"
+ },
+ {
+  "mutant": "outlier winsorizing ignores flags",
+  "file": "wrangler/transforms.py",
+  "status": "killed",
+  "killed_by": "test_winsorize_leaves_unflagged_rows_untouched"
+ }
+]

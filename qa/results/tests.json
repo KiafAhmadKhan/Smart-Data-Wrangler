@@ -1,0 +1,95 @@
+{
+ "total": 83,
+ "passed": 83,
+ "failed": 0,
+ "errors": 0,
+ "skipped": 0,
+ "seconds": 21.192398870000034,
+ "by_class": {
+  "TestAdvisor": {
+   "pass": 10,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 1.524605461999954
+  },
+  "TestAppSmoke": {
+   "pass": 6,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 5.377077309000015
+  },
+  "TestAppUploads": {
+   "pass": 4,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 0.9592523830001483
+  },
+  "TestCleaningSteps": {
+   "pass": 14,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 0.8311521430000539
+  },
+  "TestConfigAndSample": {
+   "pass": 3,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 0.004339378000167926
+  },
+  "TestDataCleaner": {
+   "pass": 5,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 0.6376920320001318
+  },
+  "TestHealthScore": {
+   "pass": 11,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 0.7836061979996884
+  },
+  "TestLoader": {
+   "pass": 3,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 0.010360077999848727
+  },
+  "TestOutlierDetector": {
+   "pass": 15,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 2.226447731999542
+  },
+  "TestRegressionsFoundByExploratoryTesting": {
+   "pass": 4,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 2.052367583999967
+  },
+  "TestScriptGeneration": {
+   "pass": 3,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 5.449902184000166
+  },
+  "TestVisualizer": {
+   "pass": 5,
+   "fail": 0,
+   "error": 0,
+   "skip": 0,
+   "secs": 0.7226069270000153
+  }
+ },
+ "skips": []
+}

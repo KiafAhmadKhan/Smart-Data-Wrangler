@@ -1,0 +1,47 @@
+[
+ {
+  "file": "ai_copilot/gemini_advisor.py",
+  "executable": 215,
+  "hit": 203
+ },
+ {
+  "file": "app.py",
+  "executable": 192,
+  "hit": 186
+ },
+ {
+  "file": "config.py",
+  "executable": 20,
+  "hit": 20
+ },
+ {
+  "file": "eda/visualizer.py",
+  "executable": 80,
+  "hit": 79
+ },
+ {
+  "file": "ml_engine/outlier_detector.py",
+  "executable": 80,
+  "hit": 79
+ },
+ {
+  "file": "profiler/health_check.py",
+  "executable": 146,
+  "hit": 145
+ },
+ {
+  "file": "wrangler/cleaner.py",
+  "executable": 123,
+  "hit": 123
+ },
+ {
+  "file": "wrangler/loader.py",
+  "executable": 25,
+  "hit": 24
+ },
+ {
+  "file": "wrangler/transforms.py",
+  "executable": 208,
+  "hit": 204
+ }
+]

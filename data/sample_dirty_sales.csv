@@ -1,0 +1,151 @@
+Order ID,Order Date,Customer Name,City,Category,Product,Quantity,Unit Price,Discount %,Total Amount,Payment Mode,Rating
+ORD-10116,27 Dec 2024,Manish Tiwari,hyderabad,Grocery,Olive Oil 1L,4.0,₹842,20.0,"₹2,694",Net Banking,5.0
+ORD-10060,09 Jul 2024,Vikram Singh,Bengaluru,Beauty,Face Serum,6.0,INR 899,15.0,"₹4,585",UPI,1.0
+ORD-10074,19-Jun-2024,Vikram Singh,Bengaluru,Home & Kitchen,Water Bottle,,INR 437,20.0,"₹1,049",Credit Card,3.0
+ORD-10049,2024-02-19,Pooja Bansal,Kolkata,Electronics,Wireless Earbuds,1.0,"₹2,198",15.0,"₹1,868",Net Banking,3.0
+ORD-10003,2024-03-01,Kavya Pillai,Delhi,Beauty,Face Serum,2.0,957,15.0,"INR 1,627",Net Banking,4.0
+ORD-10019,,Neha Verma,Hyderabad,Apparel,Denim Jeans,4.0,"INR 1,658",15.0,"₹5,637",COD,
+ORD-10005,2024-09-08,Isha Kapoor,Chennai,Electronics,Smartphone Case,3.0,₹468,0.0,"INR 1,404",COD,4.0
+ORD-10030,04/06/2024,Tanvi Desai,Pune,Home & Kitchen,Mixer Grinder,3.0,"₹3,410",20.0,"₹8,184",Credit Card,2.0
+ORD-10085,26/04/2024,Rohan Gupta,Bengaluru,Apparel,Running Shoes,2.0,"Rs. 2,810",10.0,"₹5,058",Net Banking,1.0
+ORD-10131,2024-06-13,Tanvi Desai,pune,Home & Kitchen,Water Bottle,1.0,₹368,,Rs. 350,UPI,
+ORD-10087,11/10/2024,Priya Nair, CHENNAI ,Electronics,Wireless Earbuds,4.0,"₹1,843",,"₹7,003",Credit Card,2.0
+ORD-10129,2024-08-09,Sanjay Rao,Bengaluru,Electronics,Smartphone Case,5.0,N/A,5.0,"₹2,346",Credit Card,2.0
+ORD-10062,2024-05-16,Vikram Singh,Kolkata,Electronics,Smartphone Case,5.0,₹534,10.0,"₹2,403",Debit Card,
+ORD-10044,02 May 2024,Manish Tiwari,Hyderabad,Grocery,Green Tea Box,,₹360,15.0,"₹1,530",Debit Card,2.0
+ORD-10127,2024-11-06,Divya Chopra,Hyderabad,Beauty,Shampoo 500ml,2.0,₹443,20.0,Rs. 709,Debit Card,5.0
+ORD-10050,29/11/2024,Nikhil Bose,Delhi,Electronics,Smart Watch,5.0,"₹4,697",0.0,"₹23,485",Net Banking,4.0
+ORD-10013,2024-04-05,Aditya Menon,Hyderabad,Grocery,Basmati Rice 5kg,2.0,₹819,15.0,1392,Credit Card,1.0
+ORD-10012,2024-05-12,Karan Mehta,Delhi,Apparel,Cotton T-Shirt,2.0,614,15.0,1044,Debit Card,4.0
+ORD-10128,04 Dec 2024,Nikhil Bose,Pune,Apparel,Running Shoes,2.0,"INR 3,246",20.0,"INR 5,194",Credit Card,4.0
+ORD-10088,2024-11-11,Rohan Gupta,Chennai,Grocery,Basmati Rice 5kg,1.0,₹690,10.0,₹621,Debit Card,3.0
+ORD-10045,2024-07-22,ARJUN PATEL , delhi,Apparel,Cotton T-Shirt,1.0,Rs. 556,20.0,445,COD,2.0
+ORD-10080,2024-08-05,Isha Kapoor,Pune,Grocery,Basmati Rice 5kg,6.0,₹779,15.0,"₹3,973",UPI,2.0
+ORD-10122,20/09/2024,Aditya Menon,Pune,Home & Kitchen,Cookware Set,3.0,"₹2,631",0.0,"Rs. 7,893",Debit Card,2.0
+ORD-10032,2024-04-14,Isha Kapoor,Delhi,Electronics,Smart Watch,5000.0,"₹4,664",0.0,"₹23,320,000",UPI,1.0
+ORD-10021,2024-12-28,Nikhil Bose,Chennai,Home & Kitchen,Mixer Grinder,6.0,"₹3,509",5.0,20001,UPI,1.0
+ORD-10123,29/10/2024,Priya Nair,delhi,Home & Kitchen,Cookware Set,2.0,"Rs. 2,567",0.0,"₹5,134",COD,5.0
+ORD-10081,20/04/2024,Isha Kapoor,Pune,Electronics,Wireless Earbuds,4.0,"₹1,879",0.0,7516,Credit Card,5.0
+ORD-10031,18/11/2024,,Bengaluru,Beauty,Perfume 100ml,6.0,"INR 2,125",0.0,"₹12,750",UPI,5.0
+ORD-10068,25 Jun 2024,POOJA BANSAL , hyderabad,Grocery,Green Tea Box,3.0,Rs. 373,5.0,1063,Credit Card,3.0
+ORD-10045,2024-07-22,Arjun Patel,Delhi,Apparel,Cotton T-Shirt,1.0,Rs. 556,20.0,445,COD,2.0
+ORD-10088,2024-11-11,Rohan Gupta,Chennai,Grocery,Basmati Rice 5kg,1.0,₹690,10.0,₹621,Debit Card,3.0
+ORD-10046,27/12/2024,Manish Tiwari,Pune,Home & Kitchen,Cookware Set,3.0,"₹2,534",15.0,6462,net banking,4.0
+ORD-10010,13/10/2024,Arjun Patel,Bengaluru,Apparel,Denim Jeans,4.0,"INR 1,819",10.0,"₹6,548",Credit Card,1.0
+ORD-10010,13/10/2024,Arjun Patel,Bengaluru,Apparel,Denim Jeans,4.0,"INR 1,819",10.0,"₹6,548",Credit Card,1.0
+ORD-10098,25 Mar 2024,Manish Tiwari,Mumbai,Beauty,Face Serum,1.0,Rs. 916,0.0,Rs. 916,Debit Card,2.0
+ORD-10132,20 Feb 2024,Vikram Singh,Mumbai,Beauty,Face Serum,6.0,821,20.0,"Rs. 3,941",Debit Card,1.0
+ORD-10124,2024-11-10,Nikhil Bose,Kolkata,Apparel,Running Shoes,2.0,"₹3,165",20.0,"₹5,064",COD,1.0
+ORD-10108,26-Nov-2024,Sanjay Rao,Pune,Apparel,Cotton T-Shirt,5.0,644,15.0,"₹2,737",Debit Card,1.0
+ORD-10078,19/04/2024,Arjun Patel,N/A,Beauty,Shampoo 500ml,3.0,₹480,20.0,1152,Net Banking,1.0
+ORD-10069,2024-11-06,Rahul Joshi,delhi,Electronics,Smart Watch,,4839,10.0,"Rs. 17,420",credit card,2.0
+ORD-10025,2024-01-07,Pooja Bansal,Bengaluru,Beauty,Face Serum,2.0,Rs. 850,0.0,"Rs. 1,700",Debit Card,
+ORD-10048,2024-10-12,Sneha Reddy,Pune,Grocery,Basmati Rice 5kg,2.0,811,15.0,"₹1,379",COD,5.0
+ORD-10006,2024-10-21,Divya Chopra,Bengaluru,Home & Kitchen,Mixer Grinder,2.0,"Rs. 3,731",10.0,"₹6,716",Net Banking,1.0
+ORD-10106,2024-11-18,Isha Kapoor, MUMBAI ,Apparel,Cotton T-Shirt,1.0,₹629,10.0,Rs. 566,UPI,3.0
+ORD-10113,28 Jan 2024,Divya Chopra,Bengaluru,Apparel,Cotton T-Shirt,1.0,₹558,20.0,Rs. 446,Debit Card,2.0
+ORD-10100,04 Feb 2024,Pooja Bansal,Bengaluru,Home & Kitchen,Cookware Set,4.0,"Rs. 2,551",20.0,"₹8,163",Credit Card,5.0
+ORD-10033,2024-10-20,Sneha Reddy,Pune,Beauty,Face Serum,4.0,915,15.0,3111,Debit Card,3.0
+ORD-10027,09-Jul-2024,Neha Verma,Chennai,Electronics,Smartphone Case,2.0,Rs. 515,20.0,Rs. 824,UPI,5.0
+ORD-10029,2024-04-01,Kavya Pillai,Bengaluru,Beauty,Face Serum,2.0,Rs. 828,,1325,Debit Card ,4.0
+ORD-10126,2024-12-23,Arjun Patel,Kolkata,Apparel,Cotton T-Shirt,4.0,₹577,15.0,"₹1,962",COD,5.0
+ORD-10097,2024-03-07,Neha Verma,Chennai,Electronics,Smart Watch,1.0,"₹5,035",15.0,"Rs. 4,280",Debit Card,5.0
+ORD-10011,19/09/2024,Ananya Iyer,Pune,Electronics,Wireless Earbuds,5.0,"Rs. 2,087",10.0,"₹9,392",UPI,1.0
+ORD-10095,15/02/2024,Divya Chopra,Mumbai,Beauty,Perfume 100ml,5.0,N/A,5.0,"Rs. 9,946",UPI,1.0
+ORD-10039,15/03/2024,Manish Tiwari,Hyderabad,Grocery,Olive Oil 1L,3.0,₹961,15.0,N/A,COD,1.0
+ORD-10073,27/10/2024,Aditya Menon,Kolkata,Grocery,Green Tea Box,1.0,N/A,5.0,₹363,Credit Card,3.0
+ORD-10082,2024-11-24,Meera Das,Bengaluru,Home & Kitchen,Cookware Set,4.0,2487,5.0,"Rs. 9,451",Net Banking,4.0
+ORD-10057,2024-12-21,Arjun Patel,Hyderabad,Home & Kitchen,Cookware Set,3.0,"Rs. 2,656",15.0,N/A,Credit Card ,5.0
+ORD-10118,01-Jan-2024,Neha Verma,Mumbai,Beauty,Shampoo 500ml,3.0,₹461,15.0,"₹1,176",COD,1.0
+ORD-10083,2024-11-08,Vikram Singh,Mumbai,Apparel,Denim Jeans,1.0,1854,,"₹1,761",upi,1.0
+ORD-10077,2024-07-13,Aarav Sharma,N/A,Grocery,Basmati Rice 5kg,2.0,Rs. 751,15.0,"₹1,277",Net Banking,3.0
+ORD-10093,30 Jan 2024,Sneha Reddy,Mumbai,Grocery,Olive Oil 1L,6.0,INR 917,20.0,"Rs. 4,402",Credit Card,2.0
+ORD-10138,16 Jul 2024,Aarav Sharma,Delhi,Electronics,Wireless Earbuds,6.0,"₹2,128",10.0,"INR 11,491",Debit Card,2.0
+ORD-10002,05/12/2024,Arjun Patel, HYDERABAD ,Electronics,Smart Watch,3.0,"₹4,869",0.0,"₹14,607",UPI,3.0
+ORD-10121,14/06/2024,Rahul Joshi,Mumbai,Apparel,Running Shoes,2.0,"₹4,50,000",20.0,"₹5,037",Credit Card,4.0
+ORD-10028,19/12/2024,Ananya Iyer, PUNE ,Electronics,Power Bank,,"INR 1,474",,"₹1,474",COD,4.0
+ORD-10035,2024-05-27,Nikhil Bose,Hyderabad,Beauty,Face Serum,1.0,958,0.0,958,Net Banking,2.0
+ORD-10004,26/02/2024,Nikhil Bose,Hyderabad,Electronics,Smartphone Case,3.0,N/A,10.0,"₹1,223",Net Banking,2.0
+ORD-10054,2024-03-04,KAVYA PILLAI , mumbai,Electronics,Wireless Earbuds,6.0,2082,10.0,"₹11,243",Debit Card,4.0
+ORD-10092,2024-08-14,Divya Chopra,Hyderabad,Beauty,Shampoo 500ml,1.0,480,10.0,₹432,Credit Card,
+ORD-10065,30 Apr 2024,,Delhi,Home & Kitchen,Mixer Grinder,6.0,"₹3,462",5.0,"₹19,733",Debit Card,2.0
+ORD-10036,2024-10-12,Manish Tiwari,Chennai,Beauty,Shampoo 500ml,5.0,Rs. 461,15.0,N/A,Net Banking ,3.0
+ORD-10008,25 Jul 2024,Meera Das,Kolkata,Electronics,Smartphone Case,9999.0,Rs. 496,20.0,"₹4,959,504",cod,2.0
+ORD-10076,27 Sep 2024,Sneha Reddy,Delhi,Home & Kitchen,Cookware Set,5.0,"₹2,788",15.0,"Rs. 11,849",Credit Card,5.0
+ORD-10065,30 Apr 2024,,Delhi,Home & Kitchen,Mixer Grinder,6.0,"₹3,462",5.0,"₹19,733",Debit Card,2.0
+ORD-10071,18/09/2024,Tanvi Desai,Pune,Grocery,Basmati Rice 5kg,4.0,INR 779,15.0,2649,Debit Card,3.0
+ORD-10024,2024-03-12,Tanvi Desai,hyderabad,Electronics,Smartphone Case,4.0,536,0.0,"Rs. 2,144",Debit Card,1.0
+ORD-10125,28/09/2024,Vikram Singh,Chennai,Apparel,Cotton T-Shirt,6.0,619,20.0,"Rs. 2,971",cod,4.0
+ORD-10084,2024-06-09,,pune,Grocery,Basmati Rice 5kg,5.0,Rs. 791,15.0,"INR 3,362",COD,5.0
+ORD-10058,23/03/2024,Sneha Reddy,Chennai,Electronics,Smartphone Case,3.0,INR 496,0.0,"Rs. 1,488",Debit Card,4.0
+ORD-10135,06 Sep 2024,Manish Tiwari,pune,Apparel,Running Shoes,2.0,"₹2,911",15.0,"INR 4,949",Debit Card,4.0
+ORD-10017,2024-01-24,Priya Nair,Kolkata,Electronics,Smart Watch,3.0,4981,,"Rs. 12,702",Debit Card,3.0
+ORD-10051,30 Mar 2024,Priya Nair,Pune,Beauty,Perfume 100ml,2.0,"INR 1,894",20.0,"Rs. 3,030",Net Banking,5.0
+ORD-10022,23/11/2024,Isha Kapoor,Bengaluru,Beauty,Face Serum,5.0,INR 969,5.0,"Rs. 4,603",Debit Card,2.0
+ORD-10089,2024-03-24,Karan Mehta,Pune,Grocery,Green Tea Box,4.0,Rs. 372,5.0,"₹1,414",Debit Card,
+ORD-10042,03/03/2024,Aarav Sharma,Kolkata,Grocery,Basmati Rice 5kg,1.0,₹766,0.0,Rs. 766,COD,4.0
+ORD-10028,19/12/2024,ANANYA IYER , pune,Electronics,Power Bank,,"INR 1,474",,"₹1,474",COD,4.0
+ORD-10063,09/10/2024,Pooja Bansal,Hyderabad,Electronics,Smart Watch,3.0,N/A,5.0,"₹15,022",Credit Card,4.0
+ORD-10117,21/01/2024,Kavya Pillai,Delhi,Home & Kitchen,Cookware Set,6.0,"INR 2,365",5.0,"₹13,480",COD,2.0
+ORD-10130,2024-03-02,Aarav Sharma,Bengaluru,Apparel,Denim Jeans,5.0,"INR 1,928",10.0,"INR 8,676",Credit Card,1.0
+ORD-10014,2024-07-30,Isha Kapoor,Hyderabad,Grocery,Green Tea Box,2.0,INR 335,20.0,INR 536,COD,3.0
+ORD-10034,01/04/2024,Nikhil Bose,Bengaluru,Electronics,Smartphone Case,2.0,₹472,5.0,₹897,Net Banking,3.0
+ORD-10007,21 Jun 2024,Aditya Menon,Chennai,Beauty,Face Serum,5.0,N/A,15.0,"₹4,038",Debit Card,2.0
+ORD-10110,2024-09-26,Manish Tiwari,Bengaluru,Electronics,Wireless Earbuds,6.0,"₹2,032",10.0,"INR 10,973",UPI,4.0
+ORD-10056,2024-05-27,Rohan Gupta,Delhi,Beauty,Face Serum,1.0,₹900,15.0,₹765,UPI,2.0
+ORD-10026,2024-09-27,,Delhi,Electronics,Smart Watch,5.0,5214,0.0,"₹26,070",Net Banking,2.0
+ORD-10134,23-Sep-2024,Karan Mehta,Bengaluru,Beauty,Face Serum,4.0,₹826,15.0,"₹2,808",Credit Card,
+ORD-10018,2024-07-09,Neha Verma,Delhi,Grocery,Green Tea Box,2.0,INR 337,10.0,607,Debit Card,1.0
+ORD-10112,16 Sep 2024,Meera Das,Pune,Grocery,Basmati Rice 5kg,3.0,₹710,20.0,"Rs. 1,704",COD,2.0
+ORD-10047,2024-07-18,Aarav Sharma,Hyderabad ,Electronics,Wireless Earbuds,1.0,"₹2,034",15.0,"₹1,729",Net Banking ,2.0
+ORD-10099,07-Apr-2024,Kavya Pillai,Mumbai,Home & Kitchen,Water Bottle,5.0,Rs. 417,10.0,"₹1,876",Debit Card,1.0
+ORD-10019,,Neha Verma,Hyderabad,Apparel,Denim Jeans,4.0,"INR 1,658",15.0,"₹5,637",COD,
+ORD-10037,2024-01-23,Rohan Gupta,Mumbai,Home & Kitchen,Cookware Set,2.0,"₹2,671",5.0,"₹5,075",Debit Card,3.0
+ORD-10096,2024-01-02,Meera Das,Pune,Electronics,Smart Watch,4.0,"Rs. 5,490",5.0,"₹20,862",Debit Card,5.0
+ORD-10040,18/02/2024,Sanjay Rao,Delhi,Apparel,Denim Jeans,5.0,"INR 1,928",20.0,"₹7,712",Debit Card,5.0
+ORD-10086,2024-01-16,Meera Das,Delhi,Electronics,Smart Watch,6.0,"₹4,602",5.0,"Rs. 26,231",COD,2.0
+ORD-10090,17/06/2024,Ananya Iyer,Mumbai,Apparel,Cotton T-Shirt,6.0,₹544,10.0,"₹2,938",UPI,5.0
+ORD-10054,2024-03-04,Kavya Pillai,Mumbai,Electronics,Wireless Earbuds,6.0,2082,10.0,"₹11,243",Debit Card,4.0
+ORD-10111,2024-03-26,Divya Chopra,Bengaluru,Electronics,Wireless Earbuds,3.0,"INR 2,175",0.0,"₹6,525",Credit Card ,4.0
+ORD-10067,22/07/2024,Sanjay Rao,Hyderabad,Apparel,Cotton T-Shirt,6.0,₹640,15.0,"₹3,264",COD,4.0
+ORD-10043,2024-02-20,Nikhil Bose,Hyderabad,Beauty,Perfume 100ml,2.0,"₹1,995",10.0,"Rs. 3,591",UPI,4.0
+ORD-10020,2024-07-22,Karan Mehta,Hyderabad,Beauty,Perfume 100ml,2.0,"INR 1,814",0.0,"₹3,628",Credit Card,5.0
+ORD-10133,04/07/2024,Meera Das,Bengaluru,Home & Kitchen,Water Bottle,1.0,Rs. 373,10.0,336,COD,1.0
+ORD-10115,19-May-2024,Rohan Gupta,Delhi,Beauty,Face Serum,6.0,Rs. 854,0.0,"₹5,124",Credit Card,5.0
+ORD-10120,2024-05-05,Priya Nair,Kolkata,Grocery,Basmati Rice 5kg,3.0,INR 816,10.0,"₹2,203",Net Banking,3.0
+ORD-10072,2024-11-13,Rahul Joshi,Hyderabad,Home & Kitchen,Mixer Grinder,6.0,"₹3,696",10.0,"Rs. 19,958",Net Banking,4.0
+ORD-10066,2024-03-26,Ananya Iyer,Chennai,Electronics,Wireless Earbuds,6.0,"Rs. 1,816",15.0,"₹9,262",UPI,1.0
+ORD-10137,2024-11-07,Kavya Pillai,Bengaluru,Grocery,Basmati Rice 5kg,1.0,INR 674,10.0,₹607,COD,1.0
+ORD-10119,2024-02-26,Nikhil Bose,bengaluru,Grocery,Basmati Rice 5kg,3.0,₹768,5.0,"Rs. 2,189",COD,4.0
+ORD-10104,10/08/2024,Sneha Reddy,Bengaluru,Beauty,Shampoo 500ml,,Rs. 432,5.0,N/A,Debit Card,3.0
+ORD-10101,2024-12-25,Nikhil Bose,Bengaluru,Apparel,Cotton T-Shirt,,INR 563,20.0,2702,Debit Card,4.0
+ORD-10114,15-Feb-2024,Priya Nair,Chennai,Grocery,Green Tea Box,3.0,323,5.0,₹921,Credit Card,
+ORD-10094,2024-01-29,Aditya Menon,Bengaluru,Apparel,Denim Jeans,3.0,"₹1,733",20.0,"₹4,159",COD,4.0
+ORD-10041,28 May 2024,Meera Das,Pune,Home & Kitchen,Mixer Grinder,2.0,3820,20.0,"₹6,112",COD,4.0
+ORD-10001,2024-02-01,Pooja Bansal, N/A ,Electronics,Smart Watch,3.0,"INR 4,937",20.0,"INR 11,849",Net Banking,3.0
+ORD-10068,25 Jun 2024,Pooja Bansal,Hyderabad,Grocery,Green Tea Box,3.0,Rs. 373,5.0,1063,Credit Card,3.0
+ORD-10136,22 Feb 2024,Nikhil Bose,Delhi,Beauty,Face Serum,3.0,₹969,5.0,"Rs. 2,762",Credit Card,1.0
+ORD-10023,2024-01-02,Nikhil Bose,Delhi,Beauty,Face Serum,3.0,INR 943,5.0,"₹2,688",UPI,4.0
+ORD-10058,23/03/2024,Sneha Reddy,Chennai,Electronics,Smartphone Case,3.0,INR 496,0.0,"Rs. 1,488",Debit Card,4.0
+ORD-10009,11 Apr 2024,Arjun Patel, DELHI ,Home & Kitchen,Mixer Grinder,6.0,"₹3,454",5.0,"₹19,688",Credit Card,5.0
+ORD-10091,26/02/2024,Rohan Gupta,Chennai,Electronics,Wireless Earbuds,5.0,"Rs. 1,874",0.0,"₹95,00,000",Credit Card,4.0
+ORD-10107,02/02/2024,Tanvi Desai,Kolkata,Grocery,Basmati Rice 5kg,1.0,₹680,10.0,₹612,Debit Card,1.0
+ORD-10059,13/03/2024,Arjun Patel,Chennai,Home & Kitchen,Mixer Grinder,800.0,"Rs. 3,700",10.0,"₹2,960,000",Credit Card,3.0
+ORD-10102,24 Sep 2024,Nikhil Bose,Chennai,Apparel,Denim Jeans,4.0,"₹1,885",,6409,COD,5.0
+ORD-10055,2024-03-31,Nikhil Bose,bengaluru,Apparel,Denim Jeans,3.0,"Rs. 1,825",0.0,"Rs. 5,475",Debit Card,3.0
+ORD-10130,2024-03-02,Aarav Sharma,Bengaluru,Apparel,Denim Jeans,5.0,"INR 1,928",10.0,"INR 8,676",Credit Card,1.0
+ORD-10109,25/10/2024,Manish Tiwari,Bengaluru,Beauty,Face Serum,3.0,₹908,0.0,"₹2,724",Debit Card,3.0
+ORD-10038,,Kavya Pillai,Pune,Apparel,Running Shoes,2.0,2926,0.0,"₹5,852",COD,2.0
+ORD-10105,2024-10-08,Rohan Gupta,Bengaluru,Electronics,Wireless Earbuds,3.0,"₹1,949",,5555,COD,4.0
+ORD-10061,2024-01-29,Neha Verma,Chennai,Electronics,Wireless Earbuds,5.0,"₹2,135",0.0,"INR 10,675",UPI,5.0
+ORD-10132,20 Feb 2024,Vikram Singh,Mumbai,Beauty,Face Serum,6.0,821,20.0,"Rs. 3,941",Debit Card,1.0
+ORD-10070,10-Jan-2024,Pooja Bansal,Chennai,Electronics,Wireless Earbuds,3.0,"₹1,875",5.0,"Rs. 5,344",Debit Card,1.0
+ORD-10053,,Aditya Menon,Hyderabad,Beauty,Perfume 100ml,1.0,"₹1,876",5.0,"Rs. 1,782",COD,1.0
+ORD-10079,04-Jun-2024,Manish Tiwari,kolkata,Home & Kitchen,Mixer Grinder,3.0,"₹3,388",15.0,"₹8,639",Credit Card,1.0
+ORD-10006,2024-10-21,Divya Chopra,Bengaluru,Home & Kitchen,Mixer Grinder,2.0,"Rs. 3,731",10.0,"₹6,716",Net Banking,1.0
+ORD-10064,01 Mar 2024,Nikhil Bose,Pune,Apparel,Running Shoes,4.0,"Rs. 2,797",15.0,"INR 9,510",Net Banking,5.0
+ORD-10103,,Aditya Menon,N/A ,Beauty,Perfume 100ml,1.0,"₹1,839",5.0,"INR 1,747",Net Banking,5.0
+ORD-10075,2024-03-28,Aarav Sharma,Pune,Grocery,Green Tea Box,3.0,₹378,20.0,Rs. 907,UPI,4.0
+ORD-10052,15/02/2024,Rahul Joshi,Hyderabad,Beauty,Shampoo 500ml,1.0,Rs. 422,0.0,422,Debit Card,
+ORD-10016,03-Mar-2024,Tanvi Desai,Kolkata,Electronics,Power Bank,1.0,"₹1,525",15.0,"Rs. 1,296",Credit Card,1.0
+ORD-10015,2024-08-18,Priya Nair,Hyderabad,Apparel,Denim Jeans,1.0,"₹1,829",15.0,N/A,UPI,4.0
