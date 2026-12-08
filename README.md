@@ -5,6 +5,15 @@ explanations**, a **point-and-click, reversible cleaning pipeline**, a **downloa
 reproduces every step, and a **Gemini-powered copilot** (cleaning plan, executive insights, data Q&A) that falls back to a
 deterministic rule-based advisor when no API key is available — so every feature works offline.
 
+<img width="1744" height="723" alt="image" src="https://github.com/user-attachments/assets/e69c8e3c-9065-4502-9c0d-f9d230fe28a8" />
+
+<img width="1776" height="763" alt="image" src="https://github.com/user-attachments/assets/4b303c4e-038b-4b32-a8b2-d64fe2dc6236" />
+
+<img width="1735" height="804" alt="image" src="https://github.com/user-attachments/assets/639aea50-b6b2-455c-975e-9cf3ebc21c65" />
+
+
+
+
 ## Highlights
 | | |
 |---|---|
